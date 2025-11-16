@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "79262575926",
+    "project_id": "furnitureecommerce-dbd1e",
+    "storage_bucket": "furnitureecommerce-dbd1e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:79262575926:android:fa897ea74ee7e4e2109797",
+        "android_client_info": {
+          "package_name": "com.example.ecommerce_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7pRwqHGEzjepX7ZSyQt-1dythdzCAX3c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
